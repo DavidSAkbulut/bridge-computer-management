@@ -6,8 +6,8 @@
 Device Manager, Disk Management, Services, Event Viewer, Task Scheduler, Users &amp; Groups, Network, Security, Registry, Power and Storage in one window, with live telemetry, an audit trail and a strict safety model.</p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/bridge-computer-management/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/smyrna-pergamum/bridge-computer-management?label=download&color=2f6fe8"/></a>
-  <a href="https://github.com/smyrna-pergamum/bridge-computer-management/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/smyrna-pergamum/bridge-computer-management/build.yml?branch=main"/></a>
+  <a href="https://github.com/DavidSAkbulut/bridge-computer-management/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/DavidSAkbulut/bridge-computer-management?label=download&color=2f6fe8"/></a>
+  <a href="https://github.com/DavidSAkbulut/bridge-computer-management/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/DavidSAkbulut/bridge-computer-management/build.yml?branch=main"/></a>
   <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4"/>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-green"/></a>
 </p>
@@ -20,7 +20,7 @@ Device Manager, Disk Management, Services, Event Viewer, Task Scheduler, Users &
 
 ## Download
 
-Get the files from the **[latest release](https://github.com/smyrna-pergamum/bridge-computer-management/releases/latest)**.
+Get the files from the **[latest release](https://github.com/DavidSAkbulut/bridge-computer-management/releases/latest)**.
 
 | Platform | File | When to use it |
 |---|---|---|
@@ -125,7 +125,7 @@ src-tauri/src/
 
 Bridge is part of a family of desktop system tools that share one design:
 
-* **[Binnacle Resource Manager](https://github.com/smyrna-pergamum/binnacle-resource-manager)**: system and AI resource control center (Windows · Linux · macOS).
+* **[Binnacle Resource Manager](https://github.com/DavidSAkbulut/binnacle-resource-manager)**: system and AI resource control center (Windows · Linux · macOS).
 
 ## License
 

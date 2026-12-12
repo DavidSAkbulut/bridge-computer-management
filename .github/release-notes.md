@@ -16,4 +16,4 @@
 * **Windows is the target platform.** Device Manager, Services, Disks, Event Viewer, Task Scheduler, Users, Network, Security, Registry and Power modules use Windows PowerShell and CIM/WMI. On Linux and macOS those modules show an error.
 * Admin-only actions ask to **Restart as administrator** through the normal UAC prompt. Nothing is elevated silently, and every change is written to the audit log.
 
-See the [README](https://github.com/smyrna-pergamum/bridge-computer-management#readme) for the full module list and the safety model.
+See the [README](https://github.com/DavidSAkbulut/bridge-computer-management#readme) for the full module list and the safety model.

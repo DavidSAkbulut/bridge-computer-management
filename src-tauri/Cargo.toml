@@ -5,7 +5,7 @@ description = "Bridge Computer Management - for Windows 10/11"
 authors = ["smyrna-pergamum"]
 edition = "2021"
 license = "MIT"
-repository = "https://github.com/smyrna-pergamum/bridge-computer-management"
+repository = "https://github.com/DavidSAkbulut/bridge-computer-management"
 
 [[bin]]
 name = "bridge-computer-management"
